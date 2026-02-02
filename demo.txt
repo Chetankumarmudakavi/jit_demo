@@ -1,4 +1,4 @@
 name: demo
 version: 1.0
 status: stable
-Description: Starting point of our git journey.
+Description: Starting point of our git journey.Glad to  have you here.
